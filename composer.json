@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezsvn",
     "description": "eZ Publish Legacy extension which provides feature complete simple solution for version management of resources using Subversion (SVN) for version control of extension content. Great for smart developers!",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "svn", "subversion", "vcs", "extension", "version-control", "north-america" ],
     "homepage": "https://github.com/se7enxweb/ezsvn",
     "license": "GPL-2.0-or-later",
@@ -22,9 +22,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=5.0.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "ezsvn",
         "ezpublish-legacy-extension-name": "ezsvn"
     }
 }

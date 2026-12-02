@@ -13,7 +13,7 @@ class ezsvnInfo
     {
         return array(
             'Name' => "eZ Publish svn extension",
-            'Version' => "2.0",
+            'Version' => "2.0.1",
             'Copyright' => "Copyright (C) 2003-2008 xrow GmbH",
             'Author' => "xrow GmbH",
             'License' => "GPL License" );
