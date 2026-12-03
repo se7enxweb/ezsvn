@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="ezsvn">
+    <metadata>
+        <name>ezsvn</name>
+        <version>2.0.2</version>
+        <status>deprecated</status>
+        <replaced_by>se7enxweb/git_manager</replaced_by>
+        <copyright>Copyright (C) ezpublishlegacyprojects; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/ezsvn</info_url>
+    </metadata>
+</extension>
